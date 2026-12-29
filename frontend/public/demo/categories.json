@@ -1,0 +1,7 @@
+[
+  { "id": "food", "name": "Еда" },
+  { "id": "salary", "name": "Зарплата" },
+  { "id": "transport", "name": "Транспорт" },
+  { "id": "housing", "name": "Жильё" },
+  { "id": "side-hustle", "name": "Подработки" }
+]

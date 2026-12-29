@@ -1,20 +1,15 @@
-export type TransactionType = 'expense' | 'income'
+export type TransactionType = 'income' | 'expense'
 
-export type TransactionCategory = 
-  | 'Еда' 
-  | 'Транспорт' 
-  | 'Жильё' 
-  | 'Развлечения' 
-  | 'Зарплата' 
-  | 'Подработки' 
-  | 'Другое'
+export type TransactionCategory = string
 
-export type Transaction = {
+export interface Transaction {
   id: string
   title: string
   description: string
   amount: number
   type: TransactionType
   category: TransactionCategory
-  date: string // Формат YYYY-MM-DD
+  date: string
 }
+
+export type TransactionDraft = Omit<Transaction, 'id'>

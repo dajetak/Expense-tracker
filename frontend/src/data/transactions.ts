@@ -7,7 +7,7 @@ export const transactions: Transaction[] = [
     description: 'Закупка еды и бытовой химии на неделю.',
     amount: 1450,
     type: 'expense',
-    category: 'Еда',
+    category: 'food', // Совпадает с id из categories.json
     date: '2026-10-01',
   },
   {
@@ -16,7 +16,7 @@ export const transactions: Transaction[] = [
     description: 'Основная выплата за первую половину месяца.',
     amount: 15000,
     type: 'income',
-    category: 'Зарплата',
+    category: 'salary', // Совпадает с id из categories.json
     date: '2026-10-02',
   },
   {
@@ -25,7 +25,7 @@ export const transactions: Transaction[] = [
     description: 'Полный бак АИ-95.',
     amount: 2100,
     type: 'expense',
-    category: 'Транспорт',
+    category: 'transport', // Совпадает с id из categories.json
     date: '2026-10-04',
   },
   {
@@ -34,7 +34,7 @@ export const transactions: Transaction[] = [
     description: 'Ежемесячный абонентский платёж по тарифу.',
     amount: 450,
     type: 'expense',
-    category: 'Жильё',
+    category: 'housing', // Совпадает с id из categories.json
     date: '2026-10-05',
   },
   {
@@ -43,7 +43,7 @@ export const transactions: Transaction[] = [
     description: 'Разработка макета баннера для клиента.',
     amount: 3500,
     type: 'income',
-    category: 'Подработки',
+    category: 'side-hustle', // Совпадает с id из categories.json
     date: '2026-10-06',
   },
 ]
